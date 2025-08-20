@@ -2,7 +2,7 @@
 
 A modern React application that lets you compare two or three products side by side. It highlights differences, provides a clean comparison view, and includes a light/dark theme toggle. Built with React Router and Material-UI.
 
-# Features
+## Features
 - Compare 2 or 3 products at once.
 
 - Highlighting for attributes that differ.
@@ -14,7 +14,7 @@ A modern React application that lets you compare two or three products side by s
 - Easy-to-use and visually clean design.
 
 
-# Getting Started
+## Getting Started
 
 1. Installation
 
@@ -22,12 +22,12 @@ Create a new folder (e.g., product_compare) and open it in your favorite editor.
 
 Install the required dependencies:
 
-# React Router
+### React Router
 ```bash
 npm install react-router-dom
 ```
 
-# Material UI
+### Material UI
 ```bash
 npm install @mui/material @mui/icons-material @emotion/react @emotion/styled
 ```
@@ -44,6 +44,6 @@ npm run dev
 
 Open in your browser at:    http://localhost:5173
 
-# Disclaimer
+## Disclaimer
 
 All product data shown in this app is fictional and for demonstration purposes only.
